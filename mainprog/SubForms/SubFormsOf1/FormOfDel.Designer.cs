@@ -83,6 +83,8 @@
             Controls.Add(help_label1);
             Controls.Add(elems_listBox);
             Controls.Add(history_label);
+            MaximizeBox = false;
+            MinimizeBox = false;
             Name = "FormOfDel";
             Text = "Удалить элемент из строки";
             ResumeLayout(false);

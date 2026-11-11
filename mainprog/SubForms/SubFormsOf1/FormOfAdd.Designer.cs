@@ -72,6 +72,8 @@
             Controls.Add(button);
             Controls.Add(textBox);
             Controls.Add(history_label);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
             Name = "FormOfAdd";
             Text = "Добавить элемент";
             ResumeLayout(false);

@@ -257,6 +257,9 @@
             Controls.Add(b_label);
             Controls.Add(a_label);
             Controls.Add(history_label);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            MinimizeBox = false;
             Name = "FormOf6";
             Text = "Найти площадь и периметр треугольника";
             ResumeLayout(false);

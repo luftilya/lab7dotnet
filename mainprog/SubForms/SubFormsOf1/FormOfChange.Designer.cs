@@ -83,6 +83,8 @@
             Controls.Add(textBox);
             Controls.Add(button);
             Controls.Add(history_label);
+            MaximizeBox = false;
+            MinimizeBox = false;
             Name = "FormOfChange";
             Text = "Изменить элемент в строке";
             ResumeLayout(false);

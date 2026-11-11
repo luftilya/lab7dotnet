@@ -186,6 +186,9 @@
             Controls.Add(b_label);
             Controls.Add(a_label);
             Controls.Add(history_label);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            MinimizeBox = false;
             Name = "FormOf5";
             Text = "Проверить, лежат ли точки в одной четверти плоскости";
             ResumeLayout(false);

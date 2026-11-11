@@ -120,6 +120,9 @@
             Controls.Add(textBox1);
             Controls.Add(n_textlabel);
             Controls.Add(history_label);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            MinimizeBox = false;
             Name = "FormOf3";
             Text = "Нахождение суммы одномерного массива A длины N";
             ResumeLayout(false);

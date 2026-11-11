@@ -179,6 +179,9 @@
             Controls.Add(b_label);
             Controls.Add(a_label);
             Controls.Add(history_label);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            MinimizeBox = false;
             Name = "FormOf4";
             Text = "Вычислить u, v, а только затем k";
             ResumeLayout(false);

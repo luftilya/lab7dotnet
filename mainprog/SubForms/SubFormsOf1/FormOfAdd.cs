@@ -38,6 +38,7 @@ public partial class FormOfAdd : Form
                 listBox.Items[listBox.SelectedIndex] = list_string + elem;
             } else
                 listBox.Items[listBox.SelectedIndex] = elem;
+            this.Close();
         }
     }
 }

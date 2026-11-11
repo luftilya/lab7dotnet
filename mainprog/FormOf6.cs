@@ -21,8 +21,10 @@ public partial class FormOf6 : Form
                 x2 = null, y2 = null,
                 x3 = null, y3 = null;
 
+        double t;
+
         if (!string.IsNullOrWhiteSpace(x1_textBox.Text)
-            && double.TryParse(x1_textBox.Text, out double t))
+            && double.TryParse(x1_textBox.Text, out t))
             x1 = t;
 
         if (!string.IsNullOrWhiteSpace(y1_textBox.Text)
@@ -52,7 +54,7 @@ public partial class FormOf6 : Form
         Point.SquareOfTriangle(p1, p2, p3, out double S);
         Point.PerimetrOfTriangle(p1, p2, p3, out double P);
 
-        s_label.Text = "S = " + S;
-        p_label.Text = "P = " + P;
+        s_label.Text = "S = " + S.ToString("F3");
+        p_label.Text = "P = " + P.ToString("F3");
     }
 }

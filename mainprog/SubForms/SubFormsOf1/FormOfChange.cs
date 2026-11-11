@@ -49,6 +49,7 @@ public partial class FormOfChange : Form
             else
                 main_listBox.Items[main_listBox.SelectedIndex] =
                     numbers_strings[main_listBox.SelectedIndex][0];
+            this.Close();
         }
     }
 }

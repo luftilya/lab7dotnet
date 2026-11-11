@@ -158,6 +158,9 @@
             Controls.Add(find_label);
             Controls.Add(find_button);
             Controls.Add(history_label);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            MinimizeBox = false;
             Name = "FormOf1";
             Text = "Количество строк, у которых среднее арифметическое элементов меньше нуля";
             contextMenuStrip.ResumeLayout(false);

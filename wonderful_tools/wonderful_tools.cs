@@ -56,8 +56,8 @@ namespace wonderful_tools
             => d = Math.Sqrt(Math.Pow((double)(p2.GetX() - p1.GetX()), 2) + Math.Pow((double)(p2.GetY() - p1.GetY()), 2));
 
         public static void SetDefaultIfNull(
-            Point p1, 
-            Point p2, 
+            Point p1,
+            Point p2,
             Point p3)
         {
             if (p1.GetX() is null)
@@ -77,9 +77,9 @@ namespace wonderful_tools
         }
 
         public static void SquareOfTriangle(
-            Point p1, 
-            Point p2, 
-            Point p3, 
+            Point p1,
+            Point p2,
+            Point p3,
             out double S)
         {
             SetDefaultIfNull(p1, p2, p3);

@@ -158,6 +158,9 @@
             Controls.Add(bpictureBox);
             Controls.Add(apictureBox);
             Controls.Add(history_label);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            MinimizeBox = false;
             Name = "FormOf2";
             Text = "Вычисление значений по заданным формулам";
             ((System.ComponentModel.ISupportInitialize)apictureBox).EndInit();
