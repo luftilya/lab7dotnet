@@ -8,7 +8,7 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace lab7.Properties {
+namespace WinFormsOfTask1.Properties {
     using System;
     
     
