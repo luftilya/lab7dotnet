@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WinFormsOfTask1\WinFormsOfTask1.csproj" />
+    <ProjectReference Include="..\WinFormsOfTask2\WinFormsOfTask2.csproj" />
+    <ProjectReference Include="..\WinFormsOfTask3\WinFormsOfTask3.csproj" />
+    <ProjectReference Include="..\WinFormsOfTask4\WinFormsOfTask4.csproj" />
+    <ProjectReference Include="..\WinFormsOfTask5\WinFormsOfTask5.csproj" />
+    <ProjectReference Include="..\WinFormsOfTask6\WinFormsOfTask6.csproj" />
+  </ItemGroup>
+
+</Project>

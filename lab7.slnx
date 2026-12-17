@@ -1,12 +1,13 @@
 <Solution>
   <Project Path="../InterfaceLibs/ConsoleMenuLib/ConsoleMenuLib.csproj" />
+  <Project Path="Lab7InConsole/Lab7InConsole.csproj" Id="13a7cbb4-97fc-484e-9ef8-b095f00df80a" />
+  <Project Path="Lab7InWinForms/Lab7InWinForms.csproj" />
   <Project Path="Lab7Task1/ConsoleOfTask1.csproj" Id="f5648a31-dbcb-4c57-926a-57fefe76bc10" />
   <Project Path="Lab7Task2/ConsoleOfTask2.csproj" Id="41e9addb-7719-46ce-9823-4ae34a78a0c4" />
   <Project Path="Lab7Task3/ConsoleOfTask3.csproj" Id="1db17d96-d725-4d9d-b522-d5f262d58881" />
   <Project Path="Lab7Task4/ConsoleOfTask4.csproj" Id="0bb31b84-a0bf-4021-ada7-6d76d0c61c1f" />
   <Project Path="Lab7Task5/ConsoleOfTask5.csproj" Id="0646d1ef-ee95-42cd-bcd8-6818527391b6" />
   <Project Path="Lab7Task6/ConsoleOfTask6.csproj" Id="d6f63aa5-9adf-4b21-8f83-befdd7f4ef96" />
-  <Project Path="mainprog/mainprog.csproj" DisplayName="MainProg" />
   <Project Path="PointsLib/PointsLib.csproj" Id="9569d781-1f09-419d-bc47-e85b66fbcb8d" />
   <Project Path="ToolsForRunLab/ToolsForRunLabLib.csproj" Id="3103184d-5909-4939-a30a-077532af0110" />
   <Project Path="WinFormsOfTask1/WinFormsOfTask1.csproj" Id="04a45e99-f0d2-44bb-8f90-e6da2ae9ed1c" />
